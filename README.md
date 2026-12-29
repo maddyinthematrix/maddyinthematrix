@@ -45,6 +45,7 @@ B.Tech Cybersecurity student at Symbiosis Skills & Professional University (2024
 ◇ **PwnBuild**: hackathon platform for college tech communities · *in development*<br />
 ◇ **ModuSec**: contributed to this modular security assessment framework<br />
 ◇ **[OWASP Agentic-Threat-Auditor](https://github.com/OWASP/Agentic-Threat-Auditor)**: submitted a trace replay fix, [PR #35](https://github.com/OWASP/Agentic-Threat-Auditor/pull/35)
+◇ **[IdentaBar](https://github.com/idevsec/IdentaBar)**: AI agent trust inspector & prompt-injection X-Ray using the Creduent protocol · *originated browser extension concept (v1.0)*<br />
 
 <br />
 
